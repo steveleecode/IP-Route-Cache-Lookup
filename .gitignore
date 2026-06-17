@@ -1,0 +1,13 @@
+# Build artifacts
+router_sim
+*.o
+*.obj
+
+# macOS metadata
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Other local files
+*.log
